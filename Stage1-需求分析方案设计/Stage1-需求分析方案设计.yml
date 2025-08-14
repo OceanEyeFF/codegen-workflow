@@ -1,0 +1,1368 @@
+app:
+  description: ''
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  mode: workflow
+  name: Stage1-需求分析方案设计
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/deepseek:0.0.6@dd589dc093c8084925858034ab5ec1fdf0d33819f43226c2f8c4a749a9acbbb2
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/moonshot:0.0.7@c2bdcb8ee7f184e0d1fd7b2f314bd11fd92cedaa3cab7548b3e3e049cebe1fdd
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/volcengine_maas:0.0.25@69d479387c274399cdf967854fa2eab8b2ece3c1b28c702724402913639dcc24
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/tongyi:0.0.37@9e635dd61046ede51c76c174a0c7dc723616cd6698b18c0273c0ee11aeb9accd
+kind: app
+version: 0.3.1
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      fileUploadConfig:
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        image_file_size_limit: 10
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 3
+    opening_statement: ''
+    retriever_resource:
+      enabled: true
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInLoop: false
+        sourceType: variable-aggregator
+        targetType: llm
+      id: 1755014220738-source-1754969322139-target
+      selected: false
+      source: '1755014220738'
+      sourceHandle: source
+      target: '1754969322139'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: variable-aggregator
+        targetType: llm
+      id: 1755014220738-source-17549693596680-target
+      selected: false
+      source: '1755014220738'
+      sourceHandle: source
+      target: '17549693596680'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: variable-aggregator
+        targetType: llm
+      id: 1755014220738-source-17549693603480-target
+      selected: false
+      source: '1755014220738'
+      sourceHandle: source
+      target: '17549693603480'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 1754836604059-source-17549690924910-target
+      selected: false
+      source: '1754836604059'
+      sourceHandle: source
+      target: '17549690924910'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 1754967809210-source-1754968188846-target
+      selected: false
+      source: '1754967809210'
+      sourceHandle: source
+      target: '1754968188846'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: document-extractor
+        targetType: llm
+      id: 1754885898733-source-1754967809210-target
+      source: '1754885898733'
+      sourceHandle: source
+      target: '1754967809210'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: document-extractor
+        targetType: llm
+      id: 1754885898733-source-1754967803760-target
+      source: '1754885898733'
+      sourceHandle: source
+      target: '1754967803760'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 1754969322139-source-1754970844608-target
+      source: '1754969322139'
+      sourceHandle: source
+      target: '1754970844608'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 17549693596680-source-1754970844608-target
+      source: '17549693596680'
+      sourceHandle: source
+      target: '1754970844608'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 17549693603480-source-1754970844608-target
+      source: '17549693603480'
+      sourceHandle: source
+      target: '1754970844608'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 1754968059276-source-1754836604059-target
+      source: '1754968059276'
+      sourceHandle: source
+      target: '1754836604059'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 1754968059276-source-17549690919020-target
+      source: '1754968059276'
+      sourceHandle: source
+      target: '17549690919020'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 1754968059276-source-17549690682390-target
+      source: '1754968059276'
+      sourceHandle: source
+      target: '17549690682390'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: variable-aggregator
+      id: 17549690924910-source-1755014220738-target
+      source: '17549690924910'
+      sourceHandle: source
+      target: '1755014220738'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: variable-aggregator
+      id: 17549690919020-source-1755014220738-target
+      source: '17549690919020'
+      sourceHandle: source
+      target: '1755014220738'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: variable-aggregator
+      id: 17549690682390-source-1755014220738-target
+      source: '17549690682390'
+      sourceHandle: source
+      target: '1755014220738'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 1754967803760-source-1754967800052-target
+      source: '1754967803760'
+      sourceHandle: source
+      target: '1754967800052'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 1754967800052-source-1754968188846-target
+      source: '1754967800052'
+      sourceHandle: source
+      target: '1754968188846'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: document-extractor
+        targetType: llm
+      id: 1754885898733-source-17550884990060-target
+      source: '1754885898733'
+      sourceHandle: source
+      target: '17550884990060'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 17550884990060-source-1754968188846-target
+      source: '17550884990060'
+      sourceHandle: source
+      target: '1754968188846'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 1754968188846-source-1755088874464-target
+      source: '1754968188846'
+      sourceHandle: source
+      target: '1755088874464'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: start
+        targetType: document-extractor
+      id: 1754836428664-source-1754885898733-target
+      source: '1754836428664'
+      sourceHandle: source
+      target: '1754885898733'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 1755088874464-source-1754968059276-target
+      source: '1755088874464'
+      sourceHandle: source
+      target: '1754968059276'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: end
+      id: 1754970844608-source-1755006598039-target
+      source: '1754970844608'
+      sourceHandle: source
+      target: '1755006598039'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        desc: ''
+        selected: false
+        title: 开始
+        type: start
+        variables:
+        - allowed_file_extensions: []
+          allowed_file_types:
+          - document
+          allowed_file_upload_methods:
+          - local_file
+          - remote_url
+          label: InputPrompt
+          max_length: 5
+          options: []
+          required: true
+          type: file
+          variable: InputPrompt
+      height: 90
+      id: '1754836428664'
+      position:
+        x: 30
+        y: 246
+      positionAbsolute:
+        x: 30
+        y: 246
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1755088874464'
+          - text
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: Doubao1.6-思考链升级250715
+          provider: langgenius/volcengine_maas/volcengine_maas
+        prompt_template:
+        - id: ca21fe26-f9d2-4f37-a3b8-d0def596513b
+          role: system
+          text: '你是一名系统架构师，请基于以下已细化的功能需求，提出3种不同的技术实现方案。
+
+
+            方案要求：
+
+            - 方案A：快速上线原型开发
+
+            - 方案B：基于A的原型拓展开发兼顾模块化型
+
+            - 方案C：长期模块化拓展友好型
+
+
+
+            每种方案需包含：
+
+            1. 方案名称与核心理念
+
+            2. 推荐技术栈（游戏引擎/前端/后端/AI功能/数据库/）
+
+            3. 关键模块划分
+
+            4. 如何支持核心功能（特别是多模型协同部分）
+
+            5. 不适用场景说明（反向约束）
+
+            6. 为非程序工作相关人员（如项目经理、策划、美术、文案）提供支持
+
+
+
+            功能需求汇总：
+
+            {{refined_function_points}}
+
+
+
+            请以分段形式清晰输出三个方案，避免使用代码或图表。'
+        - id: 41cc2954-5d45-4370-8205-17fdc3b9f9ff
+          role: user
+          text: '{{refined_function_points}} = {{#1754968188846.text#}} + {{#1754968059276.text#}}
+
+            ----------------------
+
+            开发相关核心关键词：{{#context#}}
+
+            最初需求：{{#1754885898733.text#}}
+
+            希望你能够做到忠实的基于最初需求，围绕开发相关核心关键词，针对功能需求汇总，进行架构方案设计'
+        selected: false
+        title: Doubao结果
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '1754836604059'
+      position:
+        x: 2157.2062994964017
+        y: 376
+      positionAbsolute:
+        x: 2157.2062994964017
+        y: 376
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        is_array_file: false
+        selected: false
+        title: 输入指令文本提取
+        type: document-extractor
+        variable_selector:
+        - '1754836428664'
+        - InputPrompt
+      height: 92
+      id: '1754885898733'
+      position:
+        x: 334
+        y: 246
+      positionAbsolute:
+        x: 334
+        y: 246
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.5
+          mode: chat
+          name: kimi-k2-0711-preview
+          provider: langgenius/moonshot/moonshot
+        prompt_template:
+        - id: 03dd1cb5-e858-4a59-9d2e-a927845fe322
+          role: system
+          text: '你是一名资深产品经理，请根据以下基础功能描述，进行系统性功能拆解。
+
+
+
+            要求：
+
+            1. 使用Markdown表格输出，包含字段：层级、功能名称、功能描述、输入数据、输出数据；
+
+            2. 按用户使用旅程顺序组织功能层级；
+
+            3. 避免技术实现描述，聚焦用户价值与数据流转。
+
+
+
+            基础功能描述如下：
+
+            {{input_function_description}}
+
+
+
+            请开始功能解析：'
+        - id: 52762e38-2645-4d5f-9b43-fc3d4d83f898
+          role: user
+          text: '{{#1754885898733.text#}}'
+        selected: false
+        title: 原子级解析器2
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '1754967800052'
+      position:
+        x: 942
+        y: 376
+      positionAbsolute:
+        x: 942
+        y: 376
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.5
+          mode: chat
+          name: Doubao1.6
+          provider: langgenius/volcengine_maas/volcengine_maas
+        prompt_template:
+        - id: a3835742-a8da-44c6-b161-07daffb1711e
+          role: system
+          text: '你是一名资深产品经理，请根据以下基础功能描述，进行系统性功能拆解。
+
+
+
+            要求：
+
+            1. 使用Markdown表格输出，包含字段：层级、功能名称、功能描述、输入数据、输出数据；
+
+            2. 按用户使用旅程顺序组织功能层级；
+
+            3. 避免技术实现描述，聚焦用户价值与数据流转。
+
+
+
+            基础功能描述如下：
+
+            {{input_function_description}}
+
+
+
+            请开始功能解析：'
+        - id: c6fe9f02-d035-409f-8537-f85e58fdf5bc
+          role: user
+          text: '{{#1754885898733.text#}}'
+        selected: false
+        title: 原子级解析器3
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '1754967803760'
+      position:
+        x: 638
+        y: 376
+      positionAbsolute:
+        x: 638
+        y: 376
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.5
+          mode: chat
+          name: deepseek-chat
+          provider: langgenius/deepseek/deepseek
+        prompt_template:
+        - id: b1ca28fb-a436-474d-9289-137240c3c680
+          role: system
+          text: '你是一名资深产品经理，请根据以下基础功能描述，进行系统性功能拆解。
+
+
+
+            要求：
+
+            1. 使用Markdown表格输出，包含字段：层级、功能名称、功能描述、输入数据、输出数据；
+
+            2. 按用户使用旅程顺序组织功能层级；
+
+            3. 避免技术实现描述，聚焦用户价值与数据流转。
+
+
+
+            基础功能描述如下：
+
+            {{input_function_description}}
+
+
+
+            请开始功能解析：'
+        - id: e134243f-806a-4143-b476-6ca94bba7798
+          role: user
+          text: '{{#1754885898733.text#}}'
+        selected: false
+        title: 原子级解析器1
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '1754967809210'
+      position:
+        x: 942
+        y: 246
+      positionAbsolute:
+        x: 942
+        y: 246
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params: {}
+          mode: chat
+          name: qwen3-235b-a22b-instruct-2507
+          provider: langgenius/tongyi/tongyi
+        prompt_template:
+        - id: 14c5794b-457c-4082-8c7f-ecbdc4deaf34
+          role: system
+          text: '你是一名用户体验架构师，请为以下功能点生成场景化细化描述。
+
+
+
+            请为每个功能点提供：
+
+            - 主要用户角色与使用场景
+
+            - 正常操作流程（前端交互 + 后端响应）
+
+            - 至少2种异常情况及系统应对策略
+
+            - 前后端职责划分（如：前端校验、后端鉴权）
+
+
+
+            待细化功能点：
+
+            {{function_point}}
+
+
+
+            输出格式：
+
+            功能：[名称]  
+
+            场景：[用户在什么情境下使用]  
+
+            正常流：1. ... → 2. ... → 3. ...  
+
+            异常流：[错误类型] → [系统响应]  
+
+            职责划分：前端：...｜后端：...'
+        - id: 9fb106e7-5499-4bfb-be28-a7cbf3a5177e
+          role: user
+          text: '{{#1754968188846.text#}}'
+        selected: false
+        title: 功能细化提取
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '1754968059276'
+      position:
+        x: 1854
+        y: 376
+      positionAbsolute:
+        x: 1854
+        y: 376
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1754885898733'
+          - text
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.3
+          mode: chat
+          name: deepseek-chat
+          provider: langgenius/deepseek/deepseek
+        prompt_template:
+        - id: 3801fcc6-538a-41d2-8ed6-c49945d5d82d
+          role: system
+          text: "你是一名资深产品经理。  \n请将拆解 {{#context#}} 为系统性功能点，并输出 Markdown 表格：\n\n| 层级\
+            \ | 功能名称 | 功能描述 | 输入数据 | 输出数据 |\n\n- 层级：按用户使用旅程顺序排列（如注册→使用→反馈）。  \n- 功能名称：用\
+            \ 3-5 字动词短语。  \n- 功能描述：15 字内，聚焦用户价值，无技术实现。  \n- 输入/输出数据：列出关键数据项，格式“类型/示例”。\n\
+            \n你会接收到User的一些可供参考的功能拆解，你可以从中提取有效信息。"
+        - id: 7dcc6b77-bf6a-4abb-bd94-999396a80642
+          role: user
+          text: '待整理的功能拆解：
+
+            {{#1754967809210.text#}}
+
+            {{#1754967800052.text#}}
+
+            {{#1754967803760.text#}}
+
+            {{#17550884990060.text#}}'
+        selected: false
+        title: 内容提取聚合
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '1754968188846'
+      position:
+        x: 1246
+        y: 376
+      positionAbsolute:
+        x: 1246
+        y: 376
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1755088874464'
+          - text
+        desc: ''
+        model:
+          completion_params: {}
+          mode: chat
+          name: deepseek-reasoner
+          provider: langgenius/deepseek/deepseek
+        prompt_template:
+        - id: ca21fe26-f9d2-4f37-a3b8-d0def596513b
+          role: system
+          text: '你是一名系统架构师，请基于以下已细化的功能需求，提出3种不同的技术实现方案。
+
+
+            方案要求：
+
+            - 方案A：快速上线原型开发
+
+            - 方案B：基于A的原型拓展开发兼顾模块化型
+
+            - 方案C：长期模块化拓展友好型
+
+
+
+            每种方案需包含：
+
+            1. 方案名称与核心理念
+
+            2. 推荐技术栈（游戏引擎/前端/后端/AI功能/数据库/）
+
+            3. 关键模块划分
+
+            4. 如何支持核心功能（特别是多模型协同部分）
+
+            5. 不适用场景说明（反向约束）
+
+            6. 为非程序工作相关人员（如项目经理、策划、美术、文案）提供支持
+
+
+
+            功能需求汇总：
+
+            {{refined_function_points}}
+
+
+
+            请以分段形式清晰输出三个方案，避免使用代码或图表。'
+        - id: 41cc2954-5d45-4370-8205-17fdc3b9f9ff
+          role: user
+          text: '{{refined_function_points}} = {{#1754968188846.text#}} + {{#1754968059276.text#}}
+
+            ----------------------
+
+            开发相关核心关键词：{{#context#}}
+
+            最初需求：{{#1754885898733.text#}}
+
+            希望你能够做到忠实的基于最初需求，围绕开发相关核心关键词，针对功能需求汇总，进行架构方案设计'
+        selected: false
+        title: DeepSeek结果
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '17549690682390'
+      position:
+        x: 2462
+        y: 636
+      positionAbsolute:
+        x: 2462
+        y: 636
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1755088874464'
+          - text
+        desc: ''
+        model:
+          completion_params: {}
+          mode: chat
+          name: qwen3-235b-a22b-thinking-2507
+          provider: langgenius/tongyi/tongyi
+        prompt_template:
+        - id: ca21fe26-f9d2-4f37-a3b8-d0def596513b
+          role: system
+          text: '你是一名系统架构师，请基于以下已细化的功能需求，提出3种不同的技术实现方案。
+
+
+            方案要求：
+
+            - 方案A：快速上线原型开发
+
+            - 方案B：基于A的原型拓展开发兼顾模块化型
+
+            - 方案C：长期模块化拓展友好型
+
+
+
+            每种方案需包含：
+
+            1. 方案名称与核心理念
+
+            2. 推荐技术栈（游戏引擎/前端/后端/AI功能/数据库/）
+
+            3. 关键模块划分
+
+            4. 如何支持核心功能（特别是多模型协同部分）
+
+            5. 不适用场景说明（反向约束）
+
+            6. 为非程序工作相关人员（如项目经理、策划、美术、文案）提供支持
+
+
+
+            功能需求汇总：
+
+            {{refined_function_points}}
+
+
+
+            请以分段形式清晰输出三个方案，避免使用代码或图表。'
+        - id: 41cc2954-5d45-4370-8205-17fdc3b9f9ff
+          role: user
+          text: '{{refined_function_points}} = {{#1754968188846.text#}} + {{#1754968059276.text#}}
+
+            ----------------------
+
+            开发相关核心关键词：{{#context#}}
+
+            最初需求：{{#1754885898733.text#}}
+
+            希望你能够做到忠实的基于最初需求，围绕开发相关核心关键词，针对功能需求汇总，进行架构方案设计'
+        selected: false
+        title: Qwen3 结果
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '17549690919020'
+      position:
+        x: 2462
+        y: 506
+      positionAbsolute:
+        x: 2462
+        y: 506
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1755088874464'
+          - text
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: kimi-k2-0711-preview
+          provider: langgenius/moonshot/moonshot
+        prompt_template:
+        - id: ca21fe26-f9d2-4f37-a3b8-d0def596513b
+          role: system
+          text: '你是一名系统架构师，请基于以下已细化的功能需求，提出3种不同的技术实现方案。
+
+
+            方案要求：
+
+            - 方案A：快速上线型（优先使用低代码、游戏引擎本身功能、关注核心玩法）
+
+            - 方案B：基于A的原型拓展模块化开发型（优先重复使用A的代码、关注基于A的模块化、可维护开发、完善核心玩法的拓展模块）
+
+            - 方案C：长期扩展型（模块化、可维护、可拓展、支持补丁更新）
+
+
+
+            每种方案需包含：
+
+            1. 方案名称与核心理念
+
+            2. 推荐技术栈（游戏引擎/前端/后端/AI功能/数据库/）
+
+            3. 关键模块划分
+
+            4. 如何支持核心功能（特别是多模型协同部分）
+
+            5. 不适用场景说明（反向约束）
+
+            6. 为非程序工作相关人员（如项目经理、策划、美术、文案）提供支持
+
+
+
+            功能需求汇总：
+
+            {{refined_function_points}}
+
+
+
+            请以分段形式清晰输出三个方案，避免使用代码或图表。'
+        - id: 41cc2954-5d45-4370-8205-17fdc3b9f9ff
+          role: user
+          text: '{{refined_function_points}} = {{#1754968188846.text#}} + {{#1754968059276.text#}}
+
+            ----------------------
+
+            开发相关核心关键词：{{#context#}}
+
+            最初需求：{{#1754885898733.text#}}
+
+            希望你能够做到忠实的基于最初需求，围绕开发相关核心关键词，针对功能需求汇总，进行架构方案设计'
+        selected: false
+        title: KIMI2结果
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '17549690924910'
+      position:
+        x: 2462
+        y: 376
+      positionAbsolute:
+        x: 2462
+        y: 376
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params: {}
+          mode: chat
+          name: deepseek-reasoner
+          provider: langgenius/deepseek/deepseek
+        prompt_template:
+        - id: 4a8cff68-983f-418d-a959-3284f7a08009
+          role: system
+          text: "你是一名高级解决方案架构师，请将以下多个来源的技术实现方案进行聚合整理，并给出初步评分。\n\n输入说明：\n- 来源方案可能重复、重叠、细节差异或表述不一致。\n\
+            - 需要对方案进行去重、融合优化，保留亮点，去除冗余。\n- 最终输出需严格按照三种路线分类：\n  - 方案A：快速上线型（优先使用低代码、游戏引擎本身功能、关注核心玩法）\n\
+            \  - 方案B：基于A的原型拓展模块化开发型（优先重复使用A的代码、关注基于A的模块化、可维护开发、完善核心玩法的拓展模块）\n  - 方案C：长期扩展型（模块化、可维护、可拓展、支持补丁更新）\n\
+            \n任务要求：\n1. 聚类合并相似方案，删除不可行或劣势明显的方案。\n2. 每个最终方案需包含：\n   - 名称与核心理念（简短）\n\
+            \   - 推荐技术栈（前端/后端/AI模型/数据库）\n   - 核心模块划分\n   - 如何支持核心功能（尤其是多模型协同部分）\n\
+            \   - 不适用场景（反向约束）\n3. 在整理后，对每个方案进行**初步评分**（满分5分），评估维度：\n   - 开发速度\n  \
+            \ - 性能潜力\n   - 可扩展性\n   - 成本控制\n   - 技术风险\n4. 评分需以Markdown表格呈现，并简单解释原因。\n\
+            \n输入方案列表：\n{{raw_solutions}}\n\n功能需求汇总：\n{{refined_function_points}}\n\
+            \n请先输出三方案的详细描述（A/B/C），再输出评分表，最后给出简短的总体优劣分析。\n"
+        - id: da2dd222-3ecc-4f7e-932e-4f50b488b462
+          role: user
+          text: "{{raw_solutions}} = \n{{#17549690924910.text#}}\n{{#17549690919020.text#}}\n\
+            {{#17549690682390.text#}}\n{{#1754836604059.text#}}\n\n-----\n\n{{refined_function_points}}\
+            \ = {{#1754968188846.text#}}\n\n-----\n开发关键词：{{#1755088874464.text#}}\n\
+            最初需求：{{#1754885898733.text#}}"
+        selected: false
+        title: DeepSeek初步归纳打分
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '1754969322139'
+      position:
+        x: 3070
+        y: 506
+      positionAbsolute:
+        x: 3070
+        y: 506
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params: {}
+          mode: chat
+          name: qwen3-235b-a22b-thinking-2507
+          provider: langgenius/tongyi/tongyi
+        prompt_template:
+        - id: 4a8cff68-983f-418d-a959-3284f7a08009
+          role: system
+          text: "你是一名高级解决方案架构师，请将以下多个来源的技术实现方案进行聚合整理，并给出初步评分。\n\n输入说明：\n- 来源方案可能重复、重叠、细节差异或表述不一致。\n\
+            - 需要对方案进行去重、融合优化，保留亮点，去除冗余。\n- 最终输出需严格按照三种路线分类：\n  - 方案A：快速上线型（优先使用低代码、游戏引擎本身功能、关注核心玩法）\n\
+            \  - 方案B：基于A的原型拓展模块化开发型（优先重复使用A的代码、关注基于A的模块化、可维护开发、完善核心玩法的拓展模块）\n  - 方案C：长期扩展型（模块化、可维护、可拓展、支持补丁更新）\n\
+            \n任务要求：\n1. 聚类合并相似方案，删除不可行或劣势明显的方案。\n2. 每个最终方案需包含：\n   - 名称与核心理念（简短）\n\
+            \   - 推荐技术栈（前端/后端/AI模型/数据库）\n   - 核心模块划分\n   - 如何支持核心功能（尤其是多模型协同部分）\n\
+            \   - 不适用场景（反向约束）\n3. 在整理后，对每个方案进行**初步评分**（满分5分），评估维度：\n   - 开发速度\n  \
+            \ - 性能潜力\n   - 可扩展性\n   - 成本控制\n   - 技术风险\n4. 评分需以Markdown表格呈现，并简单解释原因。\n\
+            \n输入方案列表：\n{{raw_solutions}}\n\n功能需求汇总：\n{{refined_function_points}}\n\
+            \n请先输出三方案的详细描述（A/B/C），再输出评分表，最后给出简短的总体优劣分析。\n"
+        - id: da2dd222-3ecc-4f7e-932e-4f50b488b462
+          role: user
+          text: "{{raw_solutions}} = \n{{#17549690924910.text#}}\n{{#17549690919020.text#}}\n\
+            {{#17549690682390.text#}}\n{{#1754836604059.text#}}\n\n-----\n\n{{refined_function_points}}\
+            \ = {{#1754968188846.text#}}\n\n-----\n开发关键词：{{#1755088874464.text#}}\n\
+            最初需求：{{#1754885898733.text#}}"
+        selected: false
+        title: Qwen初步归纳打分
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '17549693596680'
+      position:
+        x: 3070
+        y: 636
+      positionAbsolute:
+        x: 3070
+        y: 636
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params: {}
+          mode: chat
+          name: kimi-k2-0711-preview
+          provider: langgenius/moonshot/moonshot
+        prompt_template:
+        - id: 4a8cff68-983f-418d-a959-3284f7a08009
+          role: system
+          text: "你是一名高级解决方案架构师，请将以下多个来源的技术实现方案进行聚合整理，并给出初步评分。\n\n输入说明：\n- 来源方案可能重复、重叠、细节差异或表述不一致。\n\
+            - 需要对方案进行去重、融合优化，保留亮点，去除冗余。\n- 最终输出需严格按照三种路线分类：\n  - 方案A：快速上线型（优先使用低代码、游戏引擎本身功能、关注核心玩法）\n\
+            \  - 方案B：基于A的原型拓展模块化开发型（优先重复使用A的代码、关注基于A的模块化、可维护开发、完善核心玩法的拓展模块）\n  - 方案C：长期扩展型（模块化、可维护、可拓展、支持补丁更新）\n\
+            \n任务要求：\n1. 聚类合并相似方案，删除不可行或劣势明显的方案。\n2. 每个最终方案需包含：\n   - 名称与核心理念（简短）\n\
+            \   - 推荐技术栈（前端/后端/AI模型/数据库）\n   - 核心模块划分\n   - 如何支持核心功能（尤其是多模型协同部分）\n\
+            \   - 不适用场景（反向约束）\n3. 在整理后，对每个方案进行**初步评分**（满分5分），评估维度：\n   - 开发速度\n  \
+            \ - 性能潜力\n   - 可扩展性\n   - 成本控制\n   - 技术风险\n4. 评分需以Markdown表格呈现，并简单解释原因。\n\
+            \n输入方案列表：\n{{raw_solutions}}\n\n功能需求汇总：\n{{refined_function_points}}\n\
+            \n请先输出三方案的详细描述（A/B/C），再输出评分表，最后给出简短的总体优劣分析。\n"
+        - id: da2dd222-3ecc-4f7e-932e-4f50b488b462
+          role: user
+          text: "{{raw_solutions}} = \n{{#17549690924910.text#}}\n{{#17549690919020.text#}}\n\
+            {{#17549690682390.text#}}\n{{#1754836604059.text#}}\n\n-----\n\n{{refined_function_points}}\
+            \ = {{#1754968188846.text#}}\n\n-----\n开发关键词：{{#1755088874464.text#}}\n\
+            最初需求：{{#1754885898733.text#}}"
+        selected: false
+        title: KIMI2初步归纳打分
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '17549693603480'
+      position:
+        x: 3070
+        y: 766
+      positionAbsolute:
+        x: 3070
+        y: 766
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.3
+          mode: chat
+          name: qwen3-235b-a22b-thinking-2507
+          provider: langgenius/tongyi/tongyi
+        prompt_template:
+        - id: 3b77d42c-a228-4858-a8f7-24ab200abc06
+          role: system
+          text: "你是一名高级解决方案架构师，请将以下多个来源的技术实现方案进行聚合整理，并给出初步评分。\n\n输入说明：\n- 来源方案可能重复、重叠、细节差异或表述不一致。\n\
+            - 需要对方案进行去重、融合优化，保留亮点，去除冗余。\n- 最终输出需严格按照三种路线分类：\n  - 方案A：快速上线型（优先使用低代码、游戏引擎本身功能、关注核心玩法）\n\
+            \  - 方案B：基于A的原型拓展模块化开发型（优先重复使用A的代码、关注基于A的模块化、可维护开发、完善核心玩法的拓展模块）\n  - 方案C：长期扩展型（模块化、可维护、可拓展、支持补丁更新）\n\
+            \n任务要求：\n1. 聚类合并相似方案，删除不可行或劣势明显的方案。\n2. 每个最终方案需包含：\n   - 名称与核心理念（简短）\n\
+            \   - 推荐技术栈（前端/后端/AI模型/数据库）\n   - 核心模块划分\n   - 如何支持核心功能（尤其是多模型协同部分）\n\
+            \   - 不适用场景（反向约束）\n3. 在整理后，对每个方案进行**初步评分**（满分5分），评估维度与权重：\n\n| 维度    \
+            \         | 权重 | 评分（1-5分） | 评分依据（必须引用方案中的具体内容） |\n|------------------|------|---------------|----------------------------------------|\n\
+            | 开发难度         | 30%  |               |                              \
+            \          |\n| 性能影响         | 20%  |               |                \
+            \                        |\n| 可扩展性         | 20%  |               |  \
+            \                                      |\n| 维护成本         | 15%  |    \
+            \           |                                        |\n| 技术风险        \
+            \ | 15%  |               |                                        |\n\n\
+            4. 评分需以Markdown表格呈现，并简单解释原因。\n\n输入方案列表：\n{{raw_solutions}}\n\n功能需求汇总：\n\
+            {{refined_function_points}}\n\n请先输出三方案的详细描述（A/B/C），再输出评分表，最后给出简短的总体优劣分析。\n"
+        - id: b32d6bef-7d75-4eec-9974-86b203c06595
+          role: user
+          text: "{{raw_solutions}} = \n{{#17549693603480.text#}}\n{{#17549693596680.text#}}\n\
+            {{#1754969322139.text#}}\n----\n{{refined_function_points}} = {{#1754968188846.text#}}\n\
+            -----\n开发关键词：{{#1755088874464.text#}}\n最初需求：{{#1754885898733.text#}}"
+        selected: false
+        title: KIMI 先行方案整合 + 初步评分
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '1754970844608'
+      position:
+        x: 3375.2599211920356
+        y: 636
+      positionAbsolute:
+        x: 3375.2599211920356
+        y: 636
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        outputs:
+        - value_selector:
+          - '1754970844608'
+          - text
+          value_type: string
+          variable: Designs
+        selected: false
+        title: 设计输出
+        type: end
+      height: 90
+      id: '1755006598039'
+      position:
+        x: 3712.501995667204
+        y: 636
+      positionAbsolute:
+        x: 3712.501995667204
+        y: 636
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        desc: ''
+        output_type: string
+        selected: false
+        title: 路径归纳
+        type: variable-aggregator
+        variables:
+        - - '17549690924910'
+          - text
+        - - '17549690919020'
+          - text
+        - - '17549690682390'
+          - text
+        - - '1754836604059'
+          - text
+      height: 174
+      id: '1755014220738'
+      position:
+        x: 2765.5
+        y: 506
+      positionAbsolute:
+        x: 2765.5
+        y: 506
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.3
+          mode: chat
+          name: qwen-max-latest
+          provider: langgenius/tongyi/tongyi
+        prompt_template:
+        - id: a3835742-a8da-44c6-b161-07daffb1711e
+          role: system
+          text: '你是一名资深产品经理，请根据以下基础功能描述，进行系统性功能拆解。
+
+
+
+            要求：
+
+            1. 使用Markdown表格输出，包含字段：层级、功能名称、功能描述、输入数据、输出数据；
+
+            2. 按用户使用旅程顺序组织功能层级；
+
+            3. 避免技术实现描述，聚焦用户价值与数据流转。
+
+
+
+            基础功能描述如下：
+
+            {{input_function_description}}
+
+
+
+            请开始功能解析：'
+        - id: c6fe9f02-d035-409f-8537-f85e58fdf5bc
+          role: user
+          text: '{{#1754885898733.text#}}'
+        selected: false
+        structured_output_enabled: false
+        title: 原子级解析器4
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '17550884990060'
+      position:
+        x: 942
+        y: 514.8194468517728
+      positionAbsolute:
+        x: 942
+        y: 514.8194468517728
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1754885898733'
+          - text
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.3
+          mode: chat
+          name: Doubao1.6-思考链升级250715
+          provider: langgenius/volcengine_maas/volcengine_maas
+        prompt_template:
+        - id: 8fe83d05-a021-4dd8-914d-d954c66d8622
+          role: system
+          text: '基于 {{#1754968188846.text#}} ，忠于{{#context#}}的目标，继续输出一段「开发人员关注关键词」列表，注意自查输出内容是否符合需求。
+
+
+            格式要求：
+
+            - 使用无序列表（- 关键词：解释）
+
+            - 每条 1 行，≤15 字解释
+
+            - 仅聚焦可能直接影响技术实现、性能或边界条件的产品要素
+
+            - 数量控制在 6 个关键词内'
+        selected: false
+        title: 开发相关关键词提取
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '1755088874464'
+      position:
+        x: 1554.3934750333985
+        y: 376
+      positionAbsolute:
+        x: 1554.3934750333985
+        y: 376
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    viewport:
+      x: -3767.7369934843036
+      y: -265.8496933949451
+      zoom: 1.2599210854299778
